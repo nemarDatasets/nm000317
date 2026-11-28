@@ -1,0 +1,99 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Xuanlong Zhu": {
+      "orcid": "0000-0002-6468-8030",
+      "affiliations": [
+        {
+          "name": "Duke Kunshan University"
+        }
+      ]
+    },
+    "Hongjie Jiang": {},
+    "Chenyang Li": {},
+    "Kai Pan": {},
+    "Shaomin Zhang": {
+      "orcid": "0000-0001-6311-5946",
+      "affiliations": [
+        {
+          "name": "Zhejiang University"
+        }
+      ]
+    },
+    "Sze Chai Kwok": {
+      "orcid": "0000-0002-7439-1193",
+      "affiliations": [
+        {
+          "name": "Duke Kunshan University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.017mw",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.21203/rs.3.rs-6112006/v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000317",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000317",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data and code for \"Replay of factorized temporal journey\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "37.27 GB (243 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. Participants viewed four- to six-second videos, then judged which of two frames from the clip appeared earlier, followed by a rest period and a confidence rating. The dataset includes MNI-space electrode locations and event annotations for two studies, and is distributed in BIDS format.",
+  "methods_description": "Stereo-EEG was recorded at 1000 Hz at the Second Affiliated Hospital of Zhejiang University School of Medicine. Authors' preprocessing before release included downsampling to 1000 Hz, notch filtering at 50-250 Hz harmonics, and removal of noisy channels by a kurtosis criterion. Each trial involved a naturalistic video, a retention delay, a temporal-order judgment, a 5-second rest, and a confidence rating. Source FIF files were converted to BrainVision format.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "temporal order judgment"
+    },
+    {
+      "term": "episodic memory"
+    },
+    {
+      "term": "replay"
+    }
+  ],
+  "source_hash": "6c1a507bdd55537c165c7f7deefc2cdcb386cd58cc1e300c80408a285b96414c"
+}
