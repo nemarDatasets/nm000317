@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Contact coordinates in standard MNI space, as given by the dataset authors in MNI_locations.csv of the source release. The source does not name the MNI template."
+}

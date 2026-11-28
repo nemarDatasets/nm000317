@@ -1,0 +1,27 @@
+participant_id	species	study	original_pid	sex	age
+sub-s1p01	homo sapiens	Study 1	P01	M	n/a
+sub-s1p02	homo sapiens	Study 1	P02	F	n/a
+sub-s1p03	homo sapiens	Study 1	P03	F	n/a
+sub-s1p04	homo sapiens	Study 1	P04	M	n/a
+sub-s1p05	homo sapiens	Study 1	P05	M	n/a
+sub-s1p06	homo sapiens	Study 1	P06	F	n/a
+sub-s1p07	homo sapiens	Study 1	P07	M	n/a
+sub-s1p08	homo sapiens	Study 1	P08	M	n/a
+sub-s1p09	homo sapiens	Study 1	P09	M	n/a
+sub-s1p10	homo sapiens	Study 1	P10	F	n/a
+sub-s1p11	homo sapiens	Study 1	P11	M	n/a
+sub-s1p12	homo sapiens	Study 1	P12	M	n/a
+sub-s1p13	homo sapiens	Study 1	P13	M	n/a
+sub-s1p14	homo sapiens	Study 1	P14	M	n/a
+sub-s1p15	homo sapiens	Study 1	P15	M	n/a
+sub-s1p16	homo sapiens	Study 1	P16	M	n/a
+sub-s1p17	homo sapiens	Study 1	P17	F	n/a
+sub-s1p18	homo sapiens	Study 1	P18	M	n/a
+sub-s2p01	homo sapiens	Study 2	P01	M	n/a
+sub-s2p02	homo sapiens	Study 2	P02	F	n/a
+sub-s2p03	homo sapiens	Study 2	P03	M	n/a
+sub-s2p04	homo sapiens	Study 2	P04	M	n/a
+sub-s2p06	homo sapiens	Study 2	P06	M	n/a
+sub-s2p07	homo sapiens	Study 2	P07	M	n/a
+sub-s2p08	homo sapiens	Study 2	P08	M	n/a
+sub-s2p09	homo sapiens	Study 2	P09	F	n/a

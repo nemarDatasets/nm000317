@@ -1,0 +1,30 @@
+{
+  "TaskName": "temporaljourney",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": {
+    "Resampling": {
+      "Description": "Downsampled to 1000 Hz by the dataset authors before release (source README)"
+    },
+    "NotchFilter": {
+      "Frequencies": [
+        50,
+        100,
+        150,
+        200,
+        250
+      ],
+      "Description": "Applied by the dataset authors before release (DataPreprocessing.ipynb of the source record)"
+    }
+  },
+  "iEEGReference": "Not specified in the source release. The recordings are distributed as released by the dataset authors; no re-referencing was applied during conversion to BIDS.",
+  "RecordingDuration": 1165.466,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 51,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TaskDescription": "Continuous intracranial sEEG during episodic temporal-journey movie viewing, delay (ITI), temporal-order judgment (TOJ), and rest across Study 1 (Encoding_from_start/to_end, ITI delay, TOJ_from_start/to_end, Rest) and Study 2 (trial start, video end, toj resp, cr resp).",
+  "InstitutionName": "Second Affiliated Hospital of Zhejiang University (SAHZU) / Duke Kunshan University"
+}

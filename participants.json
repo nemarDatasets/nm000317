@@ -1,0 +1,21 @@
+{
+  "species": {
+    "Description": "Binomial species name"
+  },
+  "study": {
+    "Description": "Sub-study cohort (Study 1 vs Study 2)"
+  },
+  "original_pid": {
+    "Description": "Within-study participant ID from MetaInfo.csv"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "Participant age (not shared in source dataset)"
+  }
+}
