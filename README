@@ -64,3 +64,16 @@ preprint, "Replay of factorized temporal journey" (https://doi.org/10.21203/rs.3
 > The study was approved by the Duke Kunshan University (Permission code: FWA00021580) and SAHZU IRB committee (Permission code: IR2020001335) on Human Research.
 
 (Quoted from the preprint, https://doi.org/10.21203/rs.3.rs-6112006/v1.)
+
+## Citation and contact
+
+Xuanlong Zhu, Hongjie Jiang, Chenyang Li, Kai Pan, Shaomin Zhang, Sze Chai Kwok. "Data and code for "Replay of factorized temporal journey"". https://www.scidb.cn/detail?dataSetId=7cd364028693412abbee8f2d0d01807e. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Duke Kunshan University (Permission code: FWA00021580) and SAHZU IRB committee (Permission code: IR2020001335) on Human Research. (researchsquare_pdf:10.21203/rs.3.rs-6112006/v1 (https://www.researchsquare.com/article/rs-6112006/latest.pdf)).
+
+## At a glance
+
+- 26 participant(s); task(s): temporaljourney (conversion is signal-identical; details in Conversion below).
