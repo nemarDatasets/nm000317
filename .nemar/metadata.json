@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data and code for \"Replay of factorized temporal journey\"",
+  "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic videos. After each video and a retention delay, participants judged which of two frames from the clip had appeared earlier, then gave a confidence rating. The data are a signal-identical BIDS conversion of a Science Data Bank release, with electrode contacts in MNI space.",
+  "methods_description": "Participants viewed 4-6 second naturalistic video clips, then chose which of two frames had appeared earlier (temporal-order judgment), followed by a 5-second rest and a confidence rating. Sessions had 30 or 40 trials. Recordings were sampled at 1000 Hz at the Second Affiliated Hospital of Zhejiang University School of Medicine. The authors downsampled the data, applied notch filters at 50-250 Hz, and removed noisy channels using a kurtosis criterion. The files were converted from FIF to BrainVision format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Xuanlong Zhu": {
       "orcid": "0000-0002-6468-8030",
@@ -30,6 +35,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "temporal order judgment"
+    },
+    {
+      "term": "memory replay"
+    },
+    {
+      "term": "naturalistic video"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.017mw",
@@ -52,14 +79,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data and code for \"Replay of factorized temporal journey\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "37.27 GB (243 files)"
   ],
@@ -71,29 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. Participants viewed four- to six-second videos, then judged which of two frames from the clip appeared earlier, followed by a rest period and a confidence rating. The dataset includes MNI-space electrode locations and event annotations for two studies, and is distributed in BIDS format.",
-  "methods_description": "Stereo-EEG was recorded at 1000 Hz at the Second Affiliated Hospital of Zhejiang University School of Medicine. Authors' preprocessing before release included downsampling to 1000 Hz, notch filtering at 50-250 Hz harmonics, and removal of noisy channels by a kurtosis criterion. Each trial involved a naturalistic video, a retention delay, a temporal-order judgment, a 5-second rest, and a confidence rating. Source FIF files were converted to BrainVision format.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "temporal order judgment"
-    },
-    {
-      "term": "episodic memory"
-    },
-    {
-      "term": "replay"
-    }
-  ],
-  "source_hash": "6c1a507bdd55537c165c7f7deefc2cdcb386cd58cc1e300c80408a285b96414c"
+  "source_hash": "5d79d7f668a8d5ecf134c533c3fc3eeb1829f5991304a005153994167ef192d8"
 }
