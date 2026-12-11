@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data and code for \"Replay of factorized temporal journey\"",
+  "title": "Replay of factorized temporal journey: intracranial EEG recordings",
   "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic videos. After each video and a retention delay, participants judged which of two frames from the clip had appeared earlier, then gave a confidence rating. The data are a signal-identical BIDS conversion of a Science Data Bank release, with electrode contacts in MNI space.",
   "methods_description": "Participants viewed 4-6 second naturalistic video clips, then chose which of two frames had appeared earlier (temporal-order judgment), followed by a 5-second rest and a confidence rating. Sessions had 30 or 40 trials. Recordings were sampled at 1000 Hz at the Second Affiliated Hospital of Zhejiang University School of Medicine. The authors downsampled the data, applied notch filters at 50-250 Hz, and removed noisy channels using a kurtosis criterion. The files were converted from FIF to BrainVision format.",
   "license": "CC-BY-4.0",

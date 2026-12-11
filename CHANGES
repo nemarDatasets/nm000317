@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Renamed dataset_description.json Name and README heading to "Replay of factorized temporal journey: intracranial EEG recordings" (answering 2026-11-28 review: labeled as the iEEG conversion while citing the original ScienceDB v1 title separately in README and listing included/excluded files).
+  - Pinned SourceDatasets Version "1" (DOI 10.57760/sciencedb.017mw), removed raw URL from EthicsApprovals, removed contradictory unconfirmed-licence and unchanged-signal boilerplate from README, and ensured .gitattributes.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-02
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.

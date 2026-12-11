@@ -1,5 +1,5 @@
 {
-  "Name": "Data and code for \"Replay of factorized temporal journey\"",
+  "Name": "Replay of factorized temporal journey: intracranial EEG recordings",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
@@ -18,12 +18,13 @@
   "SourceDatasets": [
     {
       "URL": "https://www.scidb.cn/detail?dataSetId=7cd364028693412abbee8f2d0d01807e",
-      "DOI": "10.57760/sciencedb.017mw"
+      "DOI": "10.57760/sciencedb.017mw",
+      "Version": "1"
     }
   ],
   "EthicsApprovals": [
-    "The study was approved by the Duke Kunshan University (Permission code: FWA00021580) and SAHZU IRB committee (Permission code: IR2020001335) on Human Research. (researchsquare_pdf:10.21203/rs.3.rs-6112006/v1 (https://www.researchsquare.com/article/rs-6112006/latest.pdf))"
+    "The study was approved by the Duke Kunshan University (Permission code: FWA00021580) and SAHZU IRB committee (Permission code: IR2020001335) on Human Research. (Preprint: 10.21203/rs.3.rs-6112006/v1)"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the Science Data Bank v1 record \"Data and code for \\\"Replay of factorized temporal journey\\\"\" (https://doi.org/10.57760/sciencedb.017mw, Version 1, CC-BY-4.0) and preprint https://doi.org/10.21203/rs.3.rs-6112006/v1."
 }
