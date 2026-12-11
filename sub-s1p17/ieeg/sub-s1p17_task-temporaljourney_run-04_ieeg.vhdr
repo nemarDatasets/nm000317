@@ -1,1 +1,65 @@
-/annex/objects/SHA256E-s1117--ec8484fea4fa8b9b7e2625b7efdee4d714704676c47015043c1e87cd506a6c62.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written by nemar_digestion ieeg_adapter
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-s1p17_task-temporaljourney_run-04_ieeg.eeg
+MarkerFile=sub-s1p17_task-temporaljourney_run-04_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=49
+SamplingInterval=1000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=C1,,1,µV
+Ch2=C2,,1,µV
+Ch3=C3,,1,µV
+Ch4=C4,,1,µV
+Ch5=C5,,1,µV
+Ch6=C6,,1,µV
+Ch7=C7,,1,µV
+Ch8=C8,,1,µV
+Ch9=C9,,1,µV
+Ch10=C10,,1,µV
+Ch11=B1,,1,µV
+Ch12=B2,,1,µV
+Ch13=B3,,1,µV
+Ch14=B4,,1,µV
+Ch15=B5,,1,µV
+Ch16=B6,,1,µV
+Ch17=G1,,1,µV
+Ch18=G2,,1,µV
+Ch19=G3,,1,µV
+Ch20=G4,,1,µV
+Ch21=G5,,1,µV
+Ch22=D1,,1,µV
+Ch23=D2,,1,µV
+Ch24=D10,,1,µV
+Ch25=E1,,1,µV
+Ch26=E2,,1,µV
+Ch27=E3,,1,µV
+Ch28=F2,,1,µV
+Ch29=F3,,1,µV
+Ch30=F4,,1,µV
+Ch31=F5,,1,µV
+Ch32=F6,,1,µV
+Ch33=F10,,1,µV
+Ch34=H1,,1,µV
+Ch35=H2,,1,µV
+Ch36=A1,,1,µV
+Ch37=A2,,1,µV
+Ch38=A3,,1,µV
+Ch39=A4,,1,µV
+Ch40=A5,,1,µV
+Ch41=A6,,1,µV
+Ch42=A7,,1,µV
+Ch43=A12,,1,µV
+Ch44=I1,,1,µV
+Ch45=I2,,1,µV
+Ch46=I3,,1,µV
+Ch47=I4,,1,µV
+Ch48=I8,,1,µV
+Ch49=J1,,1,µV
