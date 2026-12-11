@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replay of factorized temporal journey: intracranial EEG recordings",
-  "description": "Continuous intracranial (stereo-)EEG recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. After each video, participants judged which of two frames had appeared earlier and then gave a confidence rating. The dataset comprises 121 recordings sampled at 1000 Hz with MNI-space electrode locations, converted to BIDS from a Science Data Bank release.",
-  "methods_description": "Stereo-EEG was recorded at the Second Affiliated Hospital of Zhejiang University School of Medicine while patients viewed 4-6 second naturalistic videos, then judged the temporal order of two frames from the clip and rated confidence. Sessions held 30 or 40 trials. The authors downsampled the data to 1000 Hz, applied notch filters at 50-250 Hz, and removed noisy channels using a kurtosis criterion (threshold 2.5). Source FIF files were converted to BrainVision format.",
+  "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. Participants viewed each clip, then judged which of two frames from the clip had appeared earlier, and gave a confidence rating. The dataset contains 121 recordings sampled at 1000 Hz with MNI-space electrode locations, converted to BIDS from the Science Data Bank release.",
+  "methods_description": "Patients viewed 4-6 second naturalistic videos, then after a short retention delay chose which of two frames from the clip appeared earlier (temporal-order judgment). A 5-second rest and a confidence rating followed. Sessions had 30 or 40 trials. Recordings were made at the Second Affiliated Hospital of Zhejiang University School of Medicine. The authors downsampled the data to 1000 Hz, notch-filtered at 50 Hz and its harmonics, and removed noisy channels by a kurtosis criterion. The files were converted to BrainVision format for BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,10 +37,16 @@
   },
   "keywords": [
     {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "temporal order judgment"
+    },
+    {
+      "term": "memory replay"
     },
     {
       "term": "Epilepsy",
@@ -48,13 +54,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "temporal order judgment"
-    },
-    {
-      "term": "episodic memory"
-    },
-    {
-      "term": "replay"
+      "term": "naturalistic video"
     }
   ],
   "related_identifiers": [
@@ -97,5 +97,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "866a4016a35e6c1df4d44e517c0e4774fc1feb819d042826fbee7362d4d754ab"
+  "source_hash": "eeb0d47036d756fe9e01565904ae6b5c99d1a3dca067c559c78d9d0e1ff9789d"
 }
