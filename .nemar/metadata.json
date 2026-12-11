@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replay of factorized temporal journey: intracranial EEG recordings",
-  "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic videos. After each video and a retention delay, participants judged which of two frames from the clip had appeared earlier, then gave a confidence rating. The data are a signal-identical BIDS conversion of a Science Data Bank release, with electrode contacts in MNI space.",
-  "methods_description": "Participants viewed 4-6 second naturalistic video clips, then chose which of two frames had appeared earlier (temporal-order judgment), followed by a 5-second rest and a confidence rating. Sessions had 30 or 40 trials. Recordings were sampled at 1000 Hz at the Second Affiliated Hospital of Zhejiang University School of Medicine. The authors downsampled the data, applied notch filters at 50-250 Hz, and removed noisy channels using a kurtosis criterion. The files were converted from FIF to BrainVision format.",
+  "description": "Continuous intracranial (stereo-)EEG recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. After each video, participants judged which of two frames had appeared earlier and then gave a confidence rating. The dataset comprises 121 recordings sampled at 1000 Hz with MNI-space electrode locations, converted to BIDS from a Science Data Bank release.",
+  "methods_description": "Stereo-EEG was recorded at the Second Affiliated Hospital of Zhejiang University School of Medicine while patients viewed 4-6 second naturalistic videos, then judged the temporal order of two frames from the clip and rated confidence. Sessions held 30 or 40 trials. The authors downsampled the data to 1000 Hz, applied notch filters at 50-250 Hz, and removed noisy channels using a kurtosis criterion (threshold 2.5). Source FIF files were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,10 +51,10 @@
       "term": "temporal order judgment"
     },
     {
-      "term": "memory replay"
+      "term": "episodic memory"
     },
     {
-      "term": "naturalistic video"
+      "term": "replay"
     }
   ],
   "related_identifiers": [
@@ -89,11 +89,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5d79d7f668a8d5ecf134c533c3fc3eeb1829f5991304a005153994167ef192d8"
+  "source_hash": "866a4016a35e6c1df4d44e517c0e4774fc1feb819d042826fbee7362d4d754ab"
 }
