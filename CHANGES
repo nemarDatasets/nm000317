@@ -1,3 +1,6 @@
+1.0.4 2026-12-16
+  - Cure README/LICENSE/GeneratedBy metadata and sync Version.
+
 1.0.3 2026-12-11
   - Unannexed all 121 *_ieeg.vhdr headers into regular Git (100644) per .gitattributes and #780 while preserving S3 history, keeping Name "Replay of factorized temporal journey: intracranial EEG recordings", ScienceDB v1 10.57760/sciencedb.017mw (Version "1"), and clean EthicsApprovals/README.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
