@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replay of factorized temporal journey: intracranial EEG recordings",
-  "description": "Continuous stereo-EEG (intracranial EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. Participants viewed each clip, then judged which of two frames from the clip had appeared earlier, and gave a confidence rating. The dataset contains 121 recordings sampled at 1000 Hz with MNI-space electrode locations, converted to BIDS from the Science Data Bank release.",
-  "methods_description": "Patients viewed 4-6 second naturalistic videos, then after a short retention delay chose which of two frames from the clip appeared earlier (temporal-order judgment). A 5-second rest and a confidence rating followed. Sessions had 30 or 40 trials. Recordings were made at the Second Affiliated Hospital of Zhejiang University School of Medicine. The authors downsampled the data to 1000 Hz, notch-filtered at 50 Hz and its harmonics, and removed noisy channels by a kurtosis criterion. The files were converted to BrainVision format for BIDS.",
+  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 26 patients with epilepsy performing a temporal-order judgment task on short naturalistic video clips. After each video, participants judged which of two frames from the clip had appeared earlier, then rated their confidence. The dataset comprises 121 recordings across two studies, with electrode contacts localized in MNI space, and supports investigation of neural replay of temporally structured experience.",
+  "methods_description": "Patients viewed 4-6 second naturalistic videos, followed by a retention delay, a two-frame temporal-order judgment, a 5-second rest, and a confidence rating. Sessions contained 30 or 40 trials. Recordings were made at the Second Affiliated Hospital of Zhejiang University School of Medicine at 1000 Hz. The authors downsampled the data, applied notch filters at 50-250 Hz, and removed noisy channels using a kurtosis criterion. Files were converted from FIF to BrainVision format in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,15 +43,15 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
       "term": "temporal order judgment"
     },
     {
       "term": "memory replay"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
       "term": "naturalistic video"
@@ -97,5 +97,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "eeb0d47036d756fe9e01565904ae6b5c99d1a3dca067c559c78d9d0e1ff9789d"
+  "source_hash": "dbfd4ea17a1b56ce3baa9f73fba5b831806c75791cf20ce2f2e6180e1589958b"
 }
